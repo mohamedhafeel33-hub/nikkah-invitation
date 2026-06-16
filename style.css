@@ -1,0 +1,1696 @@
+/* =========================================
+ROOT COLORS
+========================================= */
+
+:root{
+
+--emerald:#0F5132;
+--emerald-dark:#083D2B;
+--gold:#D4AF37;
+--gold-soft:#E6C068;
+--ivory:#F8F6F0;
+--glass:rgba(255,255,255,.08);
+
+}
+
+/* =========================================
+RESET
+========================================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:
+linear-gradient(
+135deg,
+#083D2B,
+#041C15
+);
+
+color:var(--ivory);
+
+overflow-x:hidden;
+
+}
+
+/* =========================================
+TYPOGRAPHY
+========================================= */
+
+h1,h2,h3,h4{
+
+font-family:'Cinzel',serif;
+
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+section{
+
+padding:80px 20px;
+
+position:relative;
+
+}
+
+/* =========================================
+PARTICLES
+========================================= */
+
+#particles{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+z-index:-1;
+
+pointer-events:none;
+
+}
+
+/* =========================================
+GLASS CARD
+========================================= */
+
+.glass-card{
+
+background:rgba(255,255,255,.06);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(212,175,55,.15);
+
+border-radius:24px;
+
+padding:40px;
+
+max-width:900px;
+
+margin:auto;
+
+box-shadow:
+0 10px 40px rgba(0,0,0,.25);
+
+}
+
+/* =========================================
+LANGUAGE MODAL
+========================================= */
+
+.language-modal{
+
+display:none;
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.75);
+
+backdrop-filter:blur(10px);
+
+justify-content:center;
+align-items:center;
+
+z-index:9999;
+
+}
+
+.language-box{
+
+width:340px;
+
+padding:30px;
+
+background:#0F5132;
+
+border-radius:25px;
+
+border:1px solid rgba(212,175,55,.3);
+
+text-align:center;
+
+}
+
+.language-box h3{
+
+margin-bottom:20px;
+
+color:var(--gold);
+
+}
+
+.language-box button{
+
+width:100%;
+
+padding:14px;
+
+margin:8px 0;
+
+border:none;
+
+border-radius:12px;
+
+cursor:pointer;
+
+background:rgba(255,255,255,.08);
+
+color:white;
+
+font-size:16px;
+
+transition:.3s;
+
+}
+
+.language-box button:hover{
+
+background:rgba(212,175,55,.15);
+
+transform:translateY(-2px);
+
+}
+
+/* =========================================
+HERO SECTION
+========================================= */
+
+#hero{
+
+min-height:100vh;
+
+display:flex;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.hero-overlay{
+
+position:absolute;
+
+inset:0;
+
+background:
+radial-gradient(
+circle at left,
+rgba(212,175,55,.08),
+transparent 50%
+);
+
+}
+
+/* =========================================
+LEFT SIDE
+========================================= */
+
+.hero-left{
+
+flex:1;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+padding:70px;
+
+z-index:2;
+
+}
+
+.bismillah-small{
+
+font-family:'Noto Naskh Arabic',serif;
+
+font-size:22px;
+
+color:var(--gold-soft);
+
+margin-bottom:25px;
+
+}
+
+.hero-left h1{
+
+font-size:58px;
+
+line-height:1.2;
+
+margin-bottom:20px;
+
+}
+
+.hero-left h1 span{
+
+color:var(--gold);
+
+display:block;
+
+margin:10px 0;
+
+}
+
+.hero-date{
+
+font-size:22px;
+
+margin-bottom:20px;
+
+color:var(--gold-soft);
+
+}
+
+.event-info p{
+
+margin:10px 0;
+
+font-size:16px;
+
+opacity:.9;
+
+}
+
+/* =========================================
+QUICK ACTIONS
+========================================= */
+
+.quick-actions{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:12px;
+
+margin-top:30px;
+
+margin-bottom:25px;
+
+}
+
+.quick-actions a{
+
+padding:12px 16px;
+
+border-radius:12px;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(212,175,55,.15);
+
+transition:.3s;
+
+}
+
+.quick-actions a:hover{
+
+transform:translateY(-3px);
+
+background:rgba(212,175,55,.08);
+
+}
+
+/* =========================================
+OPEN INVITATION BUTTON
+========================================= */
+
+#openInvitation{
+
+padding:16px 28px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-weight:600;
+
+font-size:16px;
+
+background:
+linear-gradient(
+135deg,
+var(--gold),
+var(--gold-soft)
+);
+
+color:#000;
+
+box-shadow:
+0 10px 25px rgba(212,175,55,.25);
+
+transition:.3s;
+
+width:max-content;
+
+}
+
+#openInvitation:hover{
+
+transform:scale(1.05);
+
+}
+
+/* =========================================
+RIGHT SIDE ARTWORK
+========================================= */
+
+.hero-right{
+
+flex:1;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.geometric-bg{
+
+position:absolute;
+
+inset:0;
+
+background-image:
+
+radial-gradient(
+circle,
+rgba(255,255,255,.06) 1px,
+transparent 1px
+);
+
+background-size:28px 28px;
+
+opacity:.35;
+
+}
+
+/* =========================================
+TAJ MAHAL
+========================================= */
+
+.taj{
+
+position:absolute;
+
+bottom:20px;
+
+right:20px;
+
+width:220px;
+
+opacity:.06;
+
+}
+
+/* =========================================
+PETRONAS
+========================================= */
+
+.petronas{
+
+position:absolute;
+
+top:30px;
+
+right:50px;
+
+width:200px;
+
+opacity:.06;
+
+}
+
+/* =========================================
+GOLD GLOW
+========================================= */
+
+.gold-glow{
+
+position:absolute;
+
+width:500px;
+height:500px;
+
+background:
+radial-gradient(
+circle,
+rgba(212,175,55,.15),
+transparent 70%
+);
+
+top:50%;
+right:-100px;
+
+transform:translateY(-50%);
+
+}
+
+/* =========================================
+BISMILLAH REVEAL
+========================================= */
+
+#bismillahReveal{
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+height:100vh;
+
+}
+
+.arabic-big{
+
+font-family:'Noto Naskh Arabic',serif;
+
+font-size:70px;
+
+color:var(--gold);
+
+text-align:center;
+
+animation:fadeGlow 3s ease;
+
+}
+
+@keyframes fadeGlow{
+
+0%{
+opacity:0;
+transform:scale(.8);
+}
+
+50%{
+
+opacity:1;
+
+text-shadow:
+0 0 30px var(--gold);
+
+}
+
+100%{
+opacity:0;
+transform:scale(1.1);
+}
+
+}
+
+/* =========================================
+ISLAMIC ARCH REVEAL
+========================================= */
+
+#archReveal{
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+z-index:9998;
+
+}
+
+.leftArch,
+.rightArch{
+
+position:absolute;
+
+width:50%;
+height:100%;
+
+background:#083D2B;
+
+transition:1.5s ease;
+
+}
+
+.leftArch{
+left:0;
+}
+
+.rightArch{
+right:0;
+}
+
+/* =========================================
+SECTION TITLES
+========================================= */
+
+.section-title,
+section h2{
+
+text-align:center;
+
+font-size:38px;
+
+margin-bottom:40px;
+
+color:var(--gold);
+
+}
+
+/* =========================================
+QURAN SECTION
+========================================= */
+
+#quran{
+
+text-align:center;
+
+}
+
+.arabic-verse{
+
+font-family:'Noto Naskh Arabic',serif;
+
+font-size:34px;
+
+line-height:2;
+
+color:var(--gold-soft);
+
+margin-bottom:25px;
+
+}
+
+.translation{
+
+font-size:18px;
+
+line-height:1.8;
+
+opacity:.95;
+
+max-width:700px;
+
+margin:auto;
+
+}
+
+/* =========================================
+INVITATION SECTION
+========================================= */
+
+#invitation{
+
+text-align:center;
+
+}
+
+.invite-text{
+
+font-size:24px;
+
+color:var(--gold-soft);
+
+margin-bottom:25px;
+
+font-style:italic;
+
+}
+
+.couple-highlight{
+
+font-size:42px;
+
+margin:30px 0;
+
+color:var(--gold);
+
+}
+
+.couple-highlight span{
+
+display:block;
+
+margin:12px 0;
+
+}
+
+/* =========================================
+FAMILY SECTION
+========================================= */
+
+#family{
+
+text-align:center;
+
+}
+
+.family-grid{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+.family-card{
+
+width:340px;
+
+padding:35px;
+
+background:rgba(255,255,255,.05);
+
+border-radius:25px;
+
+border:1px solid rgba(212,175,55,.15);
+
+backdrop-filter:blur(12px);
+
+transition:.4s;
+
+}
+
+.family-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+0 15px 40px rgba(212,175,55,.12);
+
+}
+
+.family-icon{
+
+font-size:50px;
+
+margin-bottom:15px;
+
+}
+
+.family-card h2{
+
+font-size:28px;
+
+margin-bottom:15px;
+
+}
+
+.family-card p{
+
+margin-bottom:15px;
+
+opacity:.8;
+
+}
+
+.family-card h4{
+
+margin:8px 0;
+
+font-weight:500;
+
+}
+
+/* =========================================
+COUNTDOWN SECTION
+========================================= */
+
+#countdown{
+
+text-align:center;
+
+}
+
+.countdown-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(4,1fr);
+
+gap:20px;
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+.count-card{
+
+padding:30px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(212,175,55,.15);
+
+backdrop-filter:blur(10px);
+
+}
+
+.count-card span{
+
+font-size:48px;
+
+font-weight:700;
+
+display:block;
+
+color:var(--gold);
+
+margin-bottom:10px;
+
+}
+
+.count-card p{
+
+font-size:16px;
+
+opacity:.85;
+
+}
+
+.time-info{
+
+margin-top:35px;
+
+font-size:18px;
+
+}
+
+.time-info p{
+
+margin:8px 0;
+
+}
+
+/* =========================================
+EVENT DETAILS
+========================================= */
+
+#eventDetails{
+
+text-align:center;
+
+}
+
+.event-grid{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+.event-card{
+
+width:260px;
+
+padding:30px;
+
+background:rgba(255,255,255,.05);
+
+border-radius:20px;
+
+border:1px solid rgba(212,175,55,.15);
+
+transition:.4s;
+
+}
+
+.event-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.event-card i{
+
+font-size:40px;
+
+color:var(--gold);
+
+margin-bottom:15px;
+
+}
+
+.event-card h3{
+
+margin-bottom:10px;
+
+}
+
+/* =========================================
+VENUE SECTION
+========================================= */
+
+#venue{
+
+text-align:center;
+
+}
+
+.venue-card{
+
+max-width:700px;
+
+}
+
+.venue-card h3{
+
+font-size:28px;
+
+margin-bottom:20px;
+
+color:var(--gold);
+
+}
+
+.venue-card p{
+
+font-size:18px;
+
+line-height:1.8;
+
+margin-bottom:30px;
+
+}
+
+/* =========================================
+GOLD BUTTON
+========================================= */
+
+.gold-btn{
+
+display:inline-block;
+
+padding:15px 28px;
+
+border-radius:50px;
+
+background:
+linear-gradient(
+135deg,
+var(--gold),
+var(--gold-soft)
+);
+
+color:#000;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.gold-btn:hover{
+
+transform:scale(1.05);
+
+}
+
+/* =========================================
+QR SECTION
+========================================= */
+
+#qrCode{
+
+text-align:center;
+
+}
+
+.qr-image{
+
+width:220px;
+
+max-width:100%;
+
+margin-bottom:20px;
+
+border-radius:15px;
+
+background:white;
+
+padding:10px;
+
+}
+
+/* =========================================
+CALENDAR SECTION
+========================================= */
+
+#calendar{
+
+text-align:center;
+
+}
+
+.calendar-grid{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+.calendar-btn{
+
+padding:16px 24px;
+
+border-radius:15px;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(212,175,55,.15);
+
+transition:.3s;
+
+min-width:220px;
+
+}
+
+.calendar-btn:hover{
+
+transform:translateY(-4px);
+
+background:rgba(212,175,55,.08);
+
+}
+
+.calendar-btn i{
+
+margin-right:10px;
+
+color:var(--gold);
+
+}
+
+/* =========================================
+BARAKALLAH SECTION
+========================================= */
+
+#barakallah{
+
+text-align:center;
+
+}
+
+#barakallah .arabic-verse{
+
+font-size:38px;
+
+margin-bottom:20px;
+
+}
+
+#barakallah p{
+
+line-height:1.9;
+
+font-size:18px;
+
+margin-bottom:15px;
+
+}
+
+/* =========================================
+SHIMMER EFFECT
+========================================= */
+
+.shimmer{
+
+background:
+linear-gradient(
+90deg,
+#D4AF37,
+#FFFFFF,
+#D4AF37
+);
+
+background-size:200%;
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+animation:shine 4s infinite;
+
+}
+
+@keyframes shine{
+
+0%{
+background-position:-200%;
+}
+
+100%{
+background-position:200%;
+}
+
+}
+
+/* =========================================
+CONTACT SECTION
+========================================= */
+
+#contact{
+
+text-align:center;
+
+}
+
+.contact-grid{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+.contact-card{
+
+width:340px;
+
+padding:35px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(212,175,55,.15);
+
+backdrop-filter:blur(12px);
+
+transition:.4s;
+
+}
+
+.contact-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+0 15px 40px rgba(212,175,55,.12);
+
+}
+
+.contact-icon{
+
+font-size:50px;
+
+margin-bottom:15px;
+
+}
+
+.contact-card h3{
+
+margin-bottom:10px;
+
+color:var(--gold);
+
+}
+
+.contact-card h4{
+
+margin-bottom:20px;
+
+font-weight:500;
+
+}
+
+.contact-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:12px;
+
+flex-wrap:wrap;
+
+}
+
+.contact-btn{
+
+padding:12px 18px;
+
+border-radius:12px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(212,175,55,.15);
+
+transition:.3s;
+
+}
+
+.contact-btn:hover{
+
+transform:translateY(-3px);
+
+background:rgba(212,175,55,.12);
+
+}
+
+.whatsapp{
+
+background:#1f8f5f;
+
+}
+
+/* =========================================
+GUESTBOOK
+========================================= */
+
+#guestbook{
+
+text-align:center;
+
+}
+
+.guestbook-card{
+
+max-width:700px;
+
+}
+
+#guestName,
+#guestMessage{
+
+width:100%;
+
+padding:15px;
+
+margin-bottom:15px;
+
+border-radius:12px;
+
+border:1px solid rgba(212,175,55,.15);
+
+background:rgba(255,255,255,.05);
+
+color:white;
+
+font-size:15px;
+
+outline:none;
+
+}
+
+#guestMessage{
+
+height:140px;
+
+resize:none;
+
+}
+
+#sendWish{
+
+border:none;
+
+cursor:pointer;
+
+margin-top:10px;
+
+}
+
+#wishList{
+
+margin-top:30px;
+
+text-align:left;
+
+}
+
+.wish-item{
+
+padding:15px;
+
+margin-bottom:12px;
+
+border-radius:12px;
+
+background:rgba(255,255,255,.05);
+
+border-left:4px solid var(--gold);
+
+}
+
+/* =========================================
+FLOATING MENU
+========================================= */
+
+.floating-menu{
+
+position:fixed;
+
+right:20px;
+
+bottom:20px;
+
+z-index:999;
+
+}
+
+#menuToggle{
+
+width:60px;
+height:60px;
+
+border:none;
+
+border-radius:50%;
+
+cursor:pointer;
+
+font-size:24px;
+
+background:
+linear-gradient(
+135deg,
+var(--gold),
+var(--gold-soft)
+);
+
+color:#000;
+
+box-shadow:
+0 10px 25px rgba(212,175,55,.25);
+
+}
+
+#menuItems{
+
+display:none;
+
+flex-direction:column;
+
+gap:10px;
+
+margin-bottom:12px;
+
+}
+
+#menuItems a{
+
+width:52px;
+height:52px;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(10px);
+
+border:1px solid rgba(212,175,55,.15);
+
+font-size:22px;
+
+transition:.3s;
+
+}
+
+#menuItems a:hover{
+
+transform:scale(1.1);
+
+background:rgba(212,175,55,.12);
+
+}
+
+.floating-menu.active #menuItems{
+
+display:flex;
+
+}
+
+/* =========================================
+FOOTER
+========================================= */
+
+footer{
+
+padding:70px 20px;
+
+text-align:center;
+
+background:rgba(0,0,0,.25);
+
+margin-top:80px;
+
+border-top:1px solid rgba(212,175,55,.1);
+
+}
+
+.footer-content h2{
+
+font-size:36px;
+
+margin-bottom:15px;
+
+}
+
+.footer-content h2 span{
+
+color:var(--gold);
+
+}
+
+.footer-content p{
+
+margin-bottom:10px;
+
+opacity:.9;
+
+}
+
+.footer-dua{
+
+margin-top:25px;
+
+font-style:italic;
+
+color:var(--gold-soft);
+
+}
+
+.footer-line{
+
+margin:25px 0;
+
+opacity:.3;
+
+}
+
+.footer-small{
+
+font-size:14px;
+
+opacity:.7;
+
+}
+
+/* =========================================
+DARK MODE
+========================================= */
+
+body.dark{
+
+background:
+linear-gradient(
+135deg,
+#050505,
+#111111
+);
+
+color:#f5f5f5;
+
+}
+
+body.dark .glass-card,
+body.dark .family-card,
+body.dark .contact-card,
+body.dark .count-card,
+body.dark .event-card{
+
+background:rgba(255,255,255,.03);
+
+}
+
+body.dark footer{
+
+background:#000;
+
+}
+
+/* =========================================
+SCROLL REVEAL
+========================================= */
+
+section{
+
+opacity:0;
+
+transform:translateY(50px);
+
+transition:
+opacity 1s ease,
+transform 1s ease;
+
+}
+
+section.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/* =========================================
+RESPONSIVE
+========================================= */
+
+@media(max-width:1024px){
+
+.hero-left{
+
+padding:50px;
+
+}
+
+.hero-left h1{
+
+font-size:46px;
+
+}
+
+.countdown-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+#hero{
+
+flex-direction:column;
+
+}
+
+.hero-left{
+
+padding:40px 25px;
+
+text-align:center;
+
+align-items:center;
+
+}
+
+.hero-right{
+
+min-height:320px;
+
+}
+
+.hero-left h1{
+
+font-size:38px;
+
+}
+
+.hero-date{
+
+font-size:18px;
+
+}
+
+.quick-actions{
+
+justify-content:center;
+
+}
+
+.family-grid,
+.contact-grid,
+.event-grid{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.family-card,
+.contact-card,
+.event-card{
+
+width:100%;
+
+max-width:380px;
+
+}
+
+.countdown-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+gap:15px;
+
+}
+
+.count-card span{
+
+font-size:34px;
+
+}
+
+.arabic-big{
+
+font-size:42px;
+
+padding:0 15px;
+
+}
+
+.arabic-verse{
+
+font-size:26px;
+
+line-height:1.8;
+
+}
+
+.section-title,
+section h2{
+
+font-size:30px;
+
+}
+
+.footer-content h2{
+
+font-size:28px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+section{
+
+padding:60px 15px;
+
+}
+
+.hero-left h1{
+
+font-size:30px;
+
+}
+
+.countdown-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.count-card{
+
+padding:20px;
+
+}
+
+.calendar-btn{
+
+width:100%;
+
+}
+
+.gold-btn{
+
+width:100%;
+
+}
+
+#menuToggle{
+
+width:55px;
+height:55px;
+
+}
+
+#menuItems a{
+
+width:48px;
+height:48px;
+
+}
+
+}
